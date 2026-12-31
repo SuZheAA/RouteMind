@@ -102,9 +102,3 @@ boundary configured by `ROUTEMIND_DATA_ROOT`, not in Git.
 - `evidence/`: lightweight committed gate and experiment evidence.
 
 See `MASTER_SPEC.md` and `MASTER_ARCHITECTURE.md` before implementation.
-
-## Project branches
-
-The main branch contains the delivery platform. The operations evidence branch has the same application code with an additional validation run and updated screenshots. Deployment and operator details use example values. The CI workflow is included as a disabled example.
-
-- [dev/operations-evidence](https://github.com/SuZheAA/RouteMind/tree/dev/operations-evidence)
