@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "graph": "RouteMind Round 3 Scientific Research",
+  "state": "CLOSED",
+  "authority": "TASK_GRAPH.yaml contains the executable task records; this file is the scientific graph index and reclassification record.",
+  "pass_model": {
+    "engineering": ["E-PENDING", "E-IN-PROGRESS", "E-PASS", "E-FAIL", "E-DEFERRED", "E-NOT-REQUIRED"],
+    "experiment": ["X-PENDING", "X-IN-PROGRESS", "X-PASS", "X-FAIL", "X-DEFERRED", "X-NOT-REQUIRED"],
+    "statistical": ["S-PENDING", "S-IN-PROGRESS", "S-PASS", "S-FAIL", "S-DEFERRED", "S-NOT-APPLICABLE"],
+    "claim": ["C-PENDING", "C-PASS", "C-NO-NOVELTY", "C-NO-CLAIM", "C-DEFERRED", "C-NOT-APPLICABLE"]
+  },
+  "reclassified_prepared_tasks": [
+    {"old_id": "R3-300", "old_title": "Production readiness contract", "classification": "ROUND_4_PRODUCTION", "preserved_as": "Round 4 production readiness lane"},
+    {"old_id": "R3-301", "old_title": "Provider-backed travel quality", "classification": "PARALLEL_ENGINEERING", "preserved_as": "Non-blocking provider validation lane"},
+    {"old_id": "R3-302", "old_title": "Larger VRPTW workloads", "classification": "CORE_RESEARCH", "preserved_as": "R3-311, R3-312, R3-315, R3-316, R3-317"},
+    {"old_id": "R3-303", "old_title": "Statistical RouteBench and RADS", "classification": "CORE_RESEARCH", "preserved_as": "R3-320 through R3-327 and R3-340 through R3-349"},
+    {"old_id": "R3-304", "old_title": "Authenticated multi-tenant identity", "classification": "ROUND_4_PRODUCTION", "preserved_as": "Round 4 identity and tenancy lane"},
+    {"old_id": "R3-305", "old_title": "Preferences, notifications, accessibility productization", "classification": "ROUND_4_PRODUCTION", "preserved_as": "Round 4 product surface lane"},
+    {"old_id": "R3-306", "old_title": "Tracing export, cost attribution, incident drills", "classification": "PARALLEL_ENGINEERING", "preserved_as": "Round 4 operations lane; not a scientific prerequisite"},
+    {"old_id": "R3-307", "old_title": "Scheduled Twin experiments", "classification": "RESEARCH_INFRASTRUCTURE", "preserved_as": "R3-330 through R3-336 with bounded manifests; scheduling remains Round 4"},
+    {"old_id": "R3-308", "old_title": "Analytical-agent evaluation", "classification": "REMOVE_FROM_ROUND_3_CRITICAL_PATH", "preserved_as": "Round 4 agent evaluation lane"},
+    {"old_id": "R3-309", "old_title": "Round 3 closure", "classification": "CORE_RESEARCH", "preserved_as": "R3-365 scientific closure"}
+  ],
+  "workstreams": [
+    {"id": "A", "title": "External Validity and Solver Science", "tasks": ["R3-300", "R3-310", "R3-311", "R3-312", "R3-313", "R3-314", "R3-315", "R3-316", "R3-317"]},
+    {"id": "B", "title": "Statistical RouteBench", "tasks": ["R3-320", "R3-321", "R3-322", "R3-323", "R3-324", "R3-325", "R3-327"]},
+    {"id": "C", "title": "Digital Twin Science", "tasks": ["R3-330", "R3-331", "R3-332", "R3-333", "R3-334", "R3-335", "R3-336"]},
+    {"id": "D", "title": "RADS Research", "tasks": ["R3-340", "R3-341", "R3-342", "R3-343", "R3-344", "R3-345", "R3-346", "R3-347", "R3-348", "R3-349"]},
+    {"id": "E", "title": "Advanced Evaluation and Scientific Closure", "tasks": ["R3-350", "R3-351", "R3-352", "R3-353", "R3-354", "R3-355", "R3-356", "R3-357", "R3-358", "R3-359", "R3-360", "R3-365"]}
+  ],
+  "critical_spine": ["R3-300", "R3-310", "R3-314", "R3-317", "R3-311", "R3-315", "R3-316", "R3-320", "R3-321", "R3-322", "R3-323", "R3-324", "R3-325", "R3-327", "R3-330", "R3-333", "R3-331", "R3-332", "R3-336", "R3-340", "R3-341", "R3-342", "R3-348", "R3-349", "R3-356", "R3-357", "R3-358", "R3-359", "R3-365"],
+  "non_blocking": ["R3-313", "R3-355", "provider-backed travel validation", "production readiness", "production identity and tenancy", "preferences and notifications", "broad agent productization"],
+  "resource_policy": "Only bounded local pilots are autonomous. Expensive campaigns require a recorded estimate and authorization. Large datasets and results remain under ROUTEMIND_DATA_ROOT.",
+  "closure_rule": "Engineering CI is necessary but cannot set X, S, or C status. Round 3 closes only after external benchmark, statistical RouteBench, held-out Twin validation or honest insufficient-data outcome, substantive RADS E/X evidence, independent reproduction, prior-art audit, negative-result review, and final claim review."
+}
